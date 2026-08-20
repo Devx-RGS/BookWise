@@ -1,6 +1,9 @@
 # BookWise AI
 
-> Your Intelligent Library Assistant - powered by AI Agents, RAG Caching, and Live Internet Search.
+> Your Intelligent Library Assistant - powered by AI Agents, RAG Caching and Live Internet Search.
+
+https://github.com/user-attachments/assets/7a56a850-1ef9-478f-be3e-f77753068434
+ 
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.x-lightgrey?logo=flask)
