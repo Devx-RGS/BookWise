@@ -1,6 +1,6 @@
 # BookWise AI
 
-> Your Intelligent Library Assistant — powered by AI Agents, RAG Caching, and Live Internet Search.
+> Your Intelligent Library Assistant - powered by AI Agents, RAG Caching, and Live Internet Search.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.x-lightgrey?logo=flask)
@@ -15,7 +15,7 @@ BookWise AI is an **Agentic AI application** that recommends books based on any 
 - **Google Books API** as the live data source for fetching real book data
 - **ChromaDB** as a local vector database for intelligent caching (RAG)
 - **LangGraph** for orchestrating the AI agent's tool-calling workflow
-- **Flask** for the web interface with a premium dark-mode chat UI
+- **Flask** for the web interface with a bright and vibrant chat UI
 
 ### How It Works (Intelligent Caching)
 
@@ -64,7 +64,7 @@ User asks for books
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/BookWise.git
+git clone https://github.com/Devx-RGS/BookWise.git
 cd BookWise
 ```
 
@@ -117,7 +117,7 @@ BookWise/
  .env.example        # Template for required env variables
  .gitignore          # Git ignore rules
  templates/
-    index.html      # Chat UI (dark mode)
+    index.html      # Chat UI (light mode)
  static/
     css/
        style.css   # Premium styling
@@ -131,7 +131,7 @@ BookWise/
 - **AI Agent** with autonomous tool-calling capability
 - **Intelligent RAG Caching** — avoids redundant API calls
 - **Live Internet Search** via Google Books API
-- **Premium Chat Interface** with dark mode
+- **Premium Chat Interface** with a bright lime theme
 - **Per-user session history** — no data leaks between users
 - **Blazing fast** responses via Groq's LPU hardware
 
