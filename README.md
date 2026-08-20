@@ -19,32 +19,22 @@ BookWise AI is an **Agentic AI application** that recommends books based on any 
 
 ### How It Works (Intelligent Caching)
 
-```
-User asks for books
-
-
-
-  Check ChromaDB    Is this topic already cached?
-  (Local Cache)
-
-
-
-   Cache
-    Hit?
-
-    Yes    No
-
-
-   Return  Call Google
-   cached  Books API
-   books
-
-          Save results
-          to ChromaDB
-
-
-          Return fresh
-          books to user
+```mermaid
+graph TD
+    A([User asks for books]) --> B[(Check ChromaDB <br/> Local Cache)]
+    B --> C{Cache Hit?}
+    C -->|Yes| D[Return cached books to user]
+    C -->|No| E[Call Google Books API]
+    E --> F[(Save results to ChromaDB)]
+    F --> G[Return fresh books to user]
+    
+    style A fill:#d7f2bb,stroke:#8bab90,color:#000
+    style B fill:#eef5ea,stroke:#3f9d20,color:#000
+    style C fill:#5bd428,stroke:#3f9d20,color:#000
+    style D fill:#d8f0cf,stroke:#8bab90,color:#000
+    style E fill:#f7fcf5,stroke:#60b940,color:#000
+    style F fill:#eef5ea,stroke:#3f9d20,color:#000
+    style G fill:#d8f0cf,stroke:#8bab90,color:#000
 ```
 
 ## Tech Stack
