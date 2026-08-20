@@ -1,0 +1,8 @@
+flask
+langchain-groq
+langgraph
+chromadb
+requests
+python-dotenv
+Flask-Session
+gunicorn
