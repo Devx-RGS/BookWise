@@ -1,13 +1,3 @@
----
-title: BookWise AI
-emoji: 📚
-colorFrom: green
-colorTo: blue
-sdk: gradio
-app_file: hf_app.py
-pinned: false
----
-
 # BookWise AI
 
 > Your Intelligent Library Assistant — powered by AI Agents, RAG Caching, and Live Internet Search.

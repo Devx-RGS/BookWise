@@ -5,5 +5,3 @@ chromadb
 requests
 python-dotenv
 Flask-Session
-gunicorn
-gradio
