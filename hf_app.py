@@ -7,12 +7,23 @@ import os
 import gradio as gr
 from dotenv import load_dotenv
 
+try:
+    import spaces
+except ImportError:
+    class spaces:
+        @staticmethod
+        def GPU(fn=None, **kwargs):
+            if fn:
+                return fn
+            return lambda f: f
+
 # Load env vars (HF Spaces injects secrets as env vars automatically)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 from smart_agent import agent_executor
 
+@spaces.GPU
 def chat(message, history):
     """Handle a user message and return the AI response."""
     formatted = []
@@ -42,7 +53,7 @@ theme = gr.themes.Soft(
     neutral_hue="gray",
 )
 
-with gr.Blocks(theme=theme, title="📚 BookWise AI") as demo:
+with gr.Blocks(title="📚 BookWise AI") as demo:
     gr.ChatInterface(
         fn=chat,
         title="📚 BookWise AI",
@@ -56,5 +67,6 @@ with gr.Blocks(theme=theme, title="📚 BookWise AI") as demo:
     )
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=7860)
+    demo.launch(server_name="0.0.0.0", server_port=7860, theme=theme)
+
 
