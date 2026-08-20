@@ -1,3 +1,13 @@
+---
+title: BookWise AI
+emoji: 📚
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # BookWise AI
 
 > Your Intelligent Library Assistant — powered by AI Agents, RAG Caching, and Live Internet Search.
